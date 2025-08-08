@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,tr,td{
+            border:1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>id</th>
+            <th>name</th>
+            <th>email</th>
+            <th>ediit option</th>
+        </tr>
+       <%  for(i of result ){ %>
+         <tr>
+            <td><%= i.ID %></td>
+            <td><%= i.UNAME %></td>
+            <td><%= i.EMAIL %></td> 
+            <td> 
+                <form  method="get" action="/users/<%= i.ID%>/edit">
+                    <button>edit</button>
+                </form>
+            </td>
+        </tr>
+        <% } %>
+        
+    </table>
+</body>
+</html>
